@@ -22,3 +22,10 @@
       a.textContent = m;
     });
   })();
+
+  (function(){
+    var header = document.querySelector('header');
+    function sync(){ document.documentElement.style.setProperty('--header-h', (header.offsetHeight + 6) + 'px'); }
+    sync();
+    if(window.ResizeObserver) new ResizeObserver(sync).observe(header);
+  })();
