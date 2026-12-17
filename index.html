@@ -44,20 +44,6 @@
       </ul>
     </nav>
   </div>
-  <aside class="actu" aria-label="Actualité réglementaire">
-    <div class="actu-in">
-      <span class="actu-tag">Actualité réglementaire</span>
-      <div class="actu-text">
-        <p><b>Évolution des seuils d’implantation des HLL dans les terrains de camping concernés&nbsp;:</b></p>
-        <ul>
-          <li>Passage de 35 à 55 HLL lorsque le terrain comprend moins de 175 emplacements&nbsp;;</li>
-          <li>Passage de 20&nbsp;% à 40&nbsp;% des emplacements dans les autres cas.</li>
-        </ul>
-        <p class="actu-src">Décret n°&nbsp;2026-1171 du 11&nbsp;décembre 2026 modifiant l’article R.&nbsp;111-38 du code de l’urbanisme.</p>
-      </div>
-      <a class="actu-more" href="#reglementation">En savoir plus</a>
-    </div>
-  </aside>
 </header>
 
 <main id="home">
@@ -67,15 +53,37 @@
   <div class="hero-shade"></div>
   <svg class="topo" viewBox="0 0 1220 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2"><path d="M-40 120 C200 40 420 200 660 120 C900 40 1080 200 1300 120"/><path d="M-40 190 C200 110 420 270 660 190 C900 110 1080 270 1300 190"/><path d="M-40 260 C200 180 420 340 660 260 C900 180 1080 340 1300 260"/><path d="M-40 330 C200 250 420 410 660 330 C900 250 1080 410 1300 330"/><path d="M-40 400 C200 320 420 480 660 400 C900 320 1080 480 1300 400"/></g></svg>
   <div class="hero-inner">
-    <div class="hero-copy">
-      <span class="tag box">Un cadre clarifié</span>
-      <h1 style="margin-top:20px">Les habitations légères de loisirs, <em>expliquées</em></h1>
-      <p class="lead">Le Syndicat des Fabricants de HLL réunit les fabricants français et porte, auprès des administrations et des professionnels de l'hôtellerie de plein air, une information de référence sur les HLL.</p>
-      <div class="cta">
-        <a class="btn btn-gold" href="guide-reglementaire-hll-sfhll.pdf" download>Télécharger le guide réglementaire</a>
-        <a class="btn btn-out" href="#comprendre">Comprendre les HLL</a>
+    <hero-slider aria-roledescription="carrousel" aria-label="À la une">
+      <div class="hero-slides">
+        <article class="hero-slide hero-actu is-active" id="actualites" data-label="Actualité réglementaire" aria-roledescription="diapositive">
+          <span class="tag hq-tag">Actualité réglementaire</span>
+          <h2 class="hero-title"><em>Augmentation</em> des quotas de HLL sur les terrains de camping</h2>
+          <div class="hq">
+            <div class="hq-item">
+              <p class="hq-fig"><s><span class="sr">Avant&nbsp;: </span>35</s><span class="hq-arrow" aria-hidden="true">→</span><strong><span class="sr">désormais&nbsp;: </span>55</strong><span class="hq-unit">HLL</span></p>
+              <p class="hq-label">Terrains de moins de 175&nbsp;emplacements</p>
+            </div>
+            <div class="hq-item">
+              <p class="hq-fig"><s><span class="sr">Avant&nbsp;: </span>20&nbsp;%</s><span class="hq-arrow" aria-hidden="true">→</span><strong><span class="sr">désormais&nbsp;: </span>40</strong><span class="hq-unit">% des emplacements</span></p>
+              <p class="hq-label">Terrains de 175 emplacements et plus</p>
+            </div>
+          </div>
+          <p class="hq-src">Article R111-38 du code de l’urbanisme en vigueur depuis le 14&nbsp;décembre 2026, modifié par Décret n°&nbsp;2026-1171 du 11&nbsp;décembre 2026 - art.&nbsp;1</p>
+          <div class="cta">
+            <a class="btn btn-gold" href="#reglementation">En savoir plus</a>
+          </div>
+        </article>
+        <div class="hero-slide hero-copy" id="hero-hll" data-label="Les HLL expliquées" aria-roledescription="diapositive" inert>
+          <span class="tag box">Un cadre clarifié</span>
+          <h1 style="margin-top:20px">Les habitations légères de loisirs, <em>expliquées</em></h1>
+          <p class="lead">Le Syndicat des Fabricants de HLL réunit les fabricants français et porte, auprès des administrations et des professionnels de l'hôtellerie de plein air, une information de référence sur les HLL.</p>
+          <div class="cta">
+            <a class="btn btn-gold" href="guide-reglementaire-hll-sfhll.pdf" download>Télécharger le guide réglementaire</a>
+            <a class="btn btn-out" href="#comprendre">Comprendre les HLL</a>
+          </div>
+        </div>
       </div>
-    </div>
+    </hero-slider>
   </div>
 </section>
 
